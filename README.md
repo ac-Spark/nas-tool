@@ -4,8 +4,6 @@
 
 **✨ 跨平台支援:** Windows (Git Bash) / Linux / macOS
 
-> 📘 **Windows 用戶:** 請參考 [Windows 使用指南](WINDOWS.md) 取得詳細說明
-
 ## 功能特色
 
 - 🔗 **掛載/卸載** NAS 網路硬碟
