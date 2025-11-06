@@ -1,0 +1,18 @@
+# by CSL
+.claude/
+
+# 環境變數 (包含敏感資訊)
+.env
+
+# 備份檔案
+*.bak
+*~
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
